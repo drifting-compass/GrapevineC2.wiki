@@ -4,4 +4,4 @@ Java is a moving target. Support for Nashorn and useful utilities like _jjs_ or 
 
 | Implementation | Version | Platform | End of Support | jjs | jshell | Nashorn | GrapevineC2 Support |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| OpenJDK       | 14.0          | Ubuntu 20.04  | September 2020| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| OpenJDK (jdk) | 14.0          | Ubuntu 20.04  | September 2020| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
